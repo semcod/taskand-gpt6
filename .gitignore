@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+state/
+secrets/
+*.token
+*.bundle
+.DS_Store

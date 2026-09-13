@@ -1,0 +1,2 @@
+**
+# Dockerfile uses only inline COPY heredocs: no files or secrets from host context.

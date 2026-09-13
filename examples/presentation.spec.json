@@ -1,0 +1,52 @@
+{
+  "slides": [
+    {
+      "title": "taskand.com",
+      "body": "Rozwijaj system zdaniem.\nTwórz artefakty, projekty Git i procesy Docker.\nNajpierw interpretacja. Potem zatwierdzony rezultat.\nWersja 0.5 / implementacja referencyjna."
+    },
+    {
+      "title": "Jedna przestrzeń. Wiele rezultatów.",
+      "body": "Prezentacja → plik PPTX i podgląd HTML.\nDashboard → jawne dane, filtr, kolejna wersja.\nProjekt → źródła, commit, repozytorium, PR / MR.\nAplikacja → zaufany szablon i lokalna usługa Compose."
+    },
+    {
+      "title": "Literówki nie zmieniają uprawnień.",
+      "body": "„Stworz projeckt taskand na github z redme.”\nModel proponuje korekty i typowane operacje.\nNiejasne odwołanie lub cel wymaga doprecyzowania.\nWpisanie zdania nie jest zgodą na wykonanie."
+    },
+    {
+      "title": "Zadanie staje się sprawdzalnym planem.",
+      "body": "artifact.create → git.commit → github.create\nParametry, właściciel, wersja i efekty są jawne.\nLLM proponuje plan; kernel waliduje kontrakty.\nDomyślnie repozytorium prywatne. Bez auto-merge."
+    },
+    {
+      "title": "Pierwszy Dockerfile rozpoczyna instalację.",
+      "body": "Budujesz obraz i uruchamiasz bootstrap w shellu.\nOdpowiadasz na pytania o cel, organizację i LLM.\nMałe procesy Dockerfile sprawdzają i zapisują konfigurację.\nBootstrap uruchamia Compose i podaje adres edytora."
+    },
+    {
+      "title": "Nadzorca zachowuje stan i granice.",
+      "body": "Bootstrap kończy pracę po instalacji.\nWymienny kontroler obsługuje edytor i propozycje planów.\nNadzorca stosuje zatwierdzone efekty i steruje Dockerem.\nStan, artefakty i sekrety mają osobne wolumeny."
+    },
+    {
+      "title": "Credentials nie są częścią promptu.",
+      "body": "Z.ai: glm-5.3, klucz z konfiguracji runtime.\nGitHub: świadomy import tokenu z lokalnego gh.\nGitLab i nowy adapter LLM mają osobne sekrety.\nSeed przechowuje pliki 0600; to jeszcze nie Vault."
+    },
+    {
+      "title": "Ewolucja artefaktu jest wersjonowana.",
+      "body": "„W prezntacji pitch zmien tytul…” → pitch@2.\n„Usun dashboard…” → ukrycie z zachowaniem historii.\n„Przywroc … do wersji 1” → nowa rewizja.\nUsunięcie pliku nie oznacza skasowania repo ani usługi."
+    },
+    {
+      "title": "Compose ewoluuje jako cały manifest.",
+      "body": "Nowa operacja → Dockerfile, obraz i potwierdzenie wyniku.\nNowa usługa → zatwierdzona rewizja Compose.\nKontroler: kandydat → test → aktywacja → healthcheck.\nPrzy błędzie: próba rollbacku, bez utraty stanu nadzorcy."
+    },
+    {
+      "title": "Autonomia ma zakres i termin.",
+      "body": "Misja ma cel, przypięty plan, deadline i limit przebiegów.\nV0.5: cykle i triggery powtarzają wyłącznie odczyty.\nSTOP i termin są sprawdzane między krokami.\nNiepewnego efektu zewnętrznego nie ponawiamy w ciemno."
+    },
+    {
+      "title": "Co jest kodem, a co kierunkiem rozwoju.",
+      "body": "Są: artefakty, Git, API adapterów, planowanie i Compose.\nWymiana kontrolera demonstruje nowe metadane wydania.\nDowolny nowy kod pozostaje kandydatem do przeglądu.\nNatywne GUI, zdalny executor i pełne samo-przepisanie: poza v0.5."
+    },
+    {
+      "title": "Zacznij od lokalnego rezultatu.",
+      "body": "„Przygotuj lokalny projekt taskand z README…”\nObejrzyj źródła i zatwierdź następną zmianę.\nDocker Engine i zewnętrzne API wymagają testów na Twoim środowisku.\nNie opublikowano jeszcze obrazu ani strony taskand.com."
+    }
+  ]
+}

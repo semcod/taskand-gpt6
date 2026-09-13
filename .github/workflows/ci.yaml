@@ -1,0 +1,19 @@
+name: Taskand CI
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Build reviewed Dockerfile
+        run: docker build -t taskand-ci .
+      - name: Test without network and host mounts
+        run: docker run --rm --network none --read-only --tmpfs /tmp:rw,nosuid,size=256m taskand-ci selftest

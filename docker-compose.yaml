@@ -1,0 +1,30 @@
+# This is the INSTALLATION Compose. Runtime Compose is generated into taskand-control.
+# Start: docker compose build bootstrap && docker compose run --rm bootstrap
+name: taskand-install
+services:
+  bootstrap:
+    image: taskand:0.5.0
+    build: .
+    command: [bootstrap]
+    stdin_open: true
+    tty: true
+    environment:
+      TASKAND_LLM_API_KEY: ${TASKAND_LLM_API_KEY:-}
+      TASKAND_LLM_MODEL: ${TASKAND_LLM_MODEL:-glm-5.3}
+      TASKAND_LLM_BASE_URL: ${TASKAND_LLM_BASE_URL:-}
+      TASKAND_SEED_IMAGE: taskand:0.5.0
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - taskand-control:/control
+      - taskand-work:/work
+      - taskand-secrets:/secrets
+      - taskand-client:/client
+volumes:
+  taskand-control:
+    name: taskand-control
+  taskand-work:
+    name: taskand-work
+  taskand-secrets:
+    name: taskand-secrets
+  taskand-client:
+    name: taskand-client
